@@ -8,8 +8,8 @@ public class GameSession : MonoBehaviour
 {
     [SerializeField] int playerLives = 3;
     [SerializeField] int score = 0;
-    [SerializeField] TextMeshProUGUI livesText;
     [SerializeField] TextMeshProUGUI scoreText;
+    [SerializeField] HealthUI healthUI;
 
 
     void Awake()
@@ -28,8 +28,8 @@ public class GameSession : MonoBehaviour
 
     void Start()
     {
-        livesText.text = playerLives.ToString();
         scoreText.text = score.ToString();
+        healthUI.SetMaxHealth(playerLives);
     }
 
     public void ProcessPlayerDeath()
@@ -55,7 +55,7 @@ public class GameSession : MonoBehaviour
         playerLives--;
         int currentSceneIndex = SceneManager.GetActiveScene().buildIndex;
         SceneManager.LoadScene(currentSceneIndex);
-        livesText.text = playerLives.ToString();
+        healthUI.UpdateHearts(playerLives);
     }
 
     void ResetGameSession()
