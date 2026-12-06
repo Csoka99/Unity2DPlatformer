@@ -125,7 +125,7 @@ GameObject:
   - component: {fileID: 4844343763932605332}
   - component: {fileID: 510330858079068256}
   - component: {fileID: 4509203682358721750}
-  - component: {fileID: 453576162967656736}
+  - component: {fileID: 4618405409664851491}
   m_Layer: 5
   m_Name: MobileControls
   m_TagString: Untagged
@@ -218,14 +218,14 @@ MonoBehaviour:
   m_BlockingMask:
     serializedVersion: 2
     m_Bits: 4294967295
---- !u!114 &453576162967656736
+--- !u!114 &4618405409664851491
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 4948141202099875250}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 277c668d9d668924285bb4cfbf662f1b, type: 3}
   m_Name: 

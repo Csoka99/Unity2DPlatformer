@@ -186,8 +186,8 @@ CapsuleCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: -0.0003721714, y: 0.02339536}
-  m_Size: {x: 0.59233904, y: 0.82208645}
+  m_Offset: {x: -0.004689932, y: 0.0016542077}
+  m_Size: {x: 0.5837035, y: 0.86556876}
   m_Direction: 0
 --- !u!50 &8162772390277800235
 Rigidbody2D:
@@ -298,7 +298,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: -0.0037231445, y: -0.40011895}
+  m_Offset: {x: -0.009640217, y: -0.40011895}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
@@ -308,5 +308,5 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 0.51217747, y: 0.08622074}
+  m_Size: {x: 0.44598866, y: 0.08622074}
   m_EdgeRadius: 0
